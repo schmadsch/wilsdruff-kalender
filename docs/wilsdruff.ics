@@ -7,7 +7,7 @@ X-WR-CALNAME:Wilsdruff – Termine und Veranstaltungen
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:2c30970dc9b780e67bd12196@wilsdruff-kalender
-DTSTAMP:20261211T055611Z
+DTSTAMP:20261212T054835Z
 SUMMARY:Sitzung des Ortschaftsrates Limbach-Birkenhain
 DTSTART:20261216T180000Z
 DTEND:20261216T190000Z
@@ -17,16 +17,188 @@ URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doc_id=7822#p190
  5
 END:VEVENT
 BEGIN:VEVENT
-UID:d6d3b6d0bcd48202d3580e6e@wilsdruff-kalender
-DTSTAMP:20261211T055611Z
+UID:4f6414e78a359f5c2c5f78d4@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
 SUMMARY:Erscheinungstermin Amtsblatt Ausgabe 25/2026
 DTSTART:20261216T230000Z
 DTEND:20261217T000000Z
-LOCATION:Birkenhain\, Mohorn\, Limbach\, Kleinopitz\, Kesselsdorf\, Wilsdru
- ff\, Oberhermsdorf\, Kaufbach\, Herzogswalde\, Helbigsdorf\, Grund\, Grumb
+LOCATION:Kaufbach\, Birkenhain\, Mohorn\, Limbach\, Kleinopitz\, Kesselsdor
+ f\, Wilsdruff\, Oberhermsdorf\, Herzogswalde\, Helbigsdorf\, Grund\, Grumb
  ach\, Braunsdorf\, Blankenstein
 DESCRIPTION:Veranstalter: Stadtverwaltung Wilsdruff
 URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doc_id=7693#p190
  5
+END:VEVENT
+BEGIN:VEVENT
+UID:49a63258cadfd663f096127d@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Technischen Ausschusses
+DTSTART:20270121T180000Z
+DTEND:20270121T190000Z
+LOCATION:Rathaus Wilsdruff\, Markt 1\, 01723 Wilsdruff
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doc_id=7905#p190
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:80b001289e6ba28beab2d9a2@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Stadtrates der Stadt Wilsdruff
+DTSTART:20270128T180000Z
+DTEND:20270128T190000Z
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doc_id=7897#p190
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:e7fcb63f477ae2bb51db37c0@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Technischen Ausschusses
+DTSTART:20270311T180000Z
+DTEND:20270311T190000Z
+LOCATION:Rathaus Wilsdruff\, Markt 1\, 01723 Wilsdruff
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doc_id=7906#p190
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:d5ab153451ff3b23c784f277@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Stadtrates der Stadt Wilsdruff
+DTSTART:20270318T180000Z
+DTEND:20270318T190000Z
+LOCATION:Wilsdruff
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doclist_page1408
+ =1&wilma_pzl_doc_id=7898#p1905
+END:VEVENT
+BEGIN:VEVENT
+UID:0655d3472a1a5eebdeca5be5@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Technischen Ausschusses
+DTSTART:20270422T170000Z
+DTEND:20270422T180000Z
+LOCATION:Rathaus Wilsdruff\, Markt 1\, 01723 Wilsdruff
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doclist_page1408
+ =1&wilma_pzl_doc_id=7907#p1905
+END:VEVENT
+BEGIN:VEVENT
+UID:ef04edc44f3b0351a60474f7@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Stadtrates der Stadt Wilsdruff
+DTSTART:20270429T170000Z
+DTEND:20270429T180000Z
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doclist_page1408
+ =1&wilma_pzl_doc_id=7899#p1905
+END:VEVENT
+BEGIN:VEVENT
+UID:684b20faa6782e767f6ae09d@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Technischen Ausschusses
+DTSTART:20270603T170000Z
+DTEND:20270603T180000Z
+LOCATION:Rathaus Wilsdruff\, Markt 1\, 01723 Wilsdruff
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doclist_page1408
+ =1&wilma_pzl_doc_id=7908#p1905
+END:VEVENT
+BEGIN:VEVENT
+UID:51baaf0af2ab9b16e9aa5b49@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Stadtrates der Stadt Wilsdruff
+DTSTART:20270610T170000Z
+DTEND:20270610T180000Z
+LOCATION:Wilsdruff
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doclist_page1408
+ =1&wilma_pzl_doc_id=7900#p1905
+END:VEVENT
+BEGIN:VEVENT
+UID:a2f5a2f613660feb4a2daebc@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Technischen Ausschusses
+DTSTART:20270701T170000Z
+DTEND:20270701T180000Z
+LOCATION:Rathaus Wilsdruff\, Markt 1\, 01723 Wilsdruff
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doclist_page1408
+ =2&wilma_pzl_doc_id=7909#p1905
+END:VEVENT
+BEGIN:VEVENT
+UID:4f6a047a6178b9e598b3fd32@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Stadtrates der Stadt Wilsdruff
+DTSTART:20270708T170000Z
+DTEND:20270708T180000Z
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doclist_page1408
+ =2&wilma_pzl_doc_id=7901#p1905
+END:VEVENT
+BEGIN:VEVENT
+UID:7a9e0f39f09a48b8f4e865c2@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Technischen Ausschusses
+DTSTART:20270909T170000Z
+DTEND:20270909T180000Z
+LOCATION:Rathaus Wilsdruff\, Markt 1\, 01723 Wilsdruff
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doclist_page1408
+ =2&wilma_pzl_doc_id=7910#p1905
+END:VEVENT
+BEGIN:VEVENT
+UID:b9ee46ce7a7ee568b3611623@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Stadtrates der Stadt Wilsdruff
+DTSTART:20270916T170000Z
+DTEND:20270916T180000Z
+LOCATION:Wilsdruff
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doclist_page1408
+ =2&wilma_pzl_doc_id=7902#p1905
+END:VEVENT
+BEGIN:VEVENT
+UID:f66da203c4855378a1d792ca@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Technischen Ausschusses
+DTSTART:20271104T180000Z
+DTEND:20271104T190000Z
+LOCATION:Rathaus Wilsdruff\, Markt 1\, 01723 Wilsdruff
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doclist_page1408
+ =2&wilma_pzl_doc_id=7911#p1905
+END:VEVENT
+BEGIN:VEVENT
+UID:7452fb351c8aa47514c5254a@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Stadtrates der Stadt Wilsdruff
+DTSTART:20271111T180000Z
+DTEND:20271111T190000Z
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doclist_page1408
+ =3&wilma_pzl_doc_id=7903#p1905
+END:VEVENT
+BEGIN:VEVENT
+UID:eb5fbbc122cc8a346ea18600@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Technischen Ausschusses
+DTSTART:20271201T230000Z
+DTEND:20271202T000000Z
+LOCATION:Rathaus Wilsdruff\, Markt 1\, 01723 Wilsdruff
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doclist_page1408
+ =3&wilma_pzl_doc_id=7912#p1905
+END:VEVENT
+BEGIN:VEVENT
+UID:e41c31fc9530f0df3f128449@wilsdruff-kalender
+DTSTAMP:20261212T054835Z
+SUMMARY:Sitzung des Stadtrates der Stadt Wilsdruff
+DTSTART:20271209T180000Z
+DTEND:20271209T190000Z
+LOCATION:Wilsdruff
+DESCRIPTION:Veranstalter: Stadt Wilsdruff
+URL:https://www.wilsdruff.de/wilma.aspx?pId=1905&wilma_pzl_doclist_page1408
+ =3&wilma_pzl_doc_id=7904#p1905
 END:VEVENT
 END:VCALENDAR
